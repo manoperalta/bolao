@@ -1,0 +1,372 @@
+/* Estilos Gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #e0e0e0; /* Cinza claro para o fundo */
+    color: #333;
+    line-height: 1.6;
+    background-image: url('https://www.transparenttextures.com/patterns/dark-denim.png'); /* Textura sutil */
+}
+
+.container {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 20px;
+    background: #ffffff; /* Fundo branco para o conteúdo principal */
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15); /* Sombra mais pronunciada */
+}
+
+header {
+    background: linear-gradient(to right, #0056b3, #007bff); /* Azul vibrante */
+    color: white;
+    text-align: center;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+    border-radius: 12px 12px 0 0;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+header h1 {
+    font-size: 2.5em;
+    margin-bottom: 0.5rem;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+header p {
+    font-size: 1.1em;
+    opacity: 0.9;
+}
+
+.form-container {
+    background: #f9f9f9; /* Fundo mais claro para o formulário */
+    padding: 2.5rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    margin-bottom: 2rem;
+    border: 1px solid #e0e0e0;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #555;
+}
+
+input[type="text"], input[type="number"], input[type="email"], input[type="password"], select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+input:focus, select:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.25);
+    outline: none;
+}
+
+/* Estilos para as Canchas */
+.cancha-section {
+    border: 2px solid #007bff; /* Borda azul */
+    margin: 1.5rem 0;
+    padding: 1.5rem;
+    border-radius: 10px;
+    background: #e9f5ff; /* Fundo azul claro */
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.cancha-title {
+    background: #007bff; /* Azul vibrante */
+    color: white;
+    padding: 0.8rem;
+    margin: -1.5rem -1.5rem 1.5rem -1.5rem;
+    border-radius: 8px 8px 0 0;
+    text-align: center;
+    font-weight: bold;
+    font-size: 1.3em;
+    letter-spacing: 1px;
+}
+
+.jogadas-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(80px, 1fr)); /* Mais flexível */
+    gap: 15px;
+    margin-bottom: 1.5rem;
+}
+
+.jogadas-row > div {
+    text-align: center;
+}
+
+.jogada-input {
+    text-align: center;
+    font-weight: bold;
+    color: #0056b3;
+}
+
+.exp-input {
+    background-color: #fffacd; /* Amarelo claro */
+    border-color: #ffeb8e;
+    color: #856404;
+}
+
+.subtotal {
+    background-color: #d4edda; /* Verde claro */
+    border-color: #c3e6cb;
+    font-weight: bold;
+    text-align: center;
+    color: #155724;
+    font-size: 1.1em;
+}
+
+/* Botões */
+.btn {
+    background: #28a745; /* Verde para ações primárias */
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 17px;
+    margin: 5px;
+    text-decoration: none;
+    display: inline-block;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn:hover {
+    background: #218838;
+    transform: translateY(-2px);
+}
+
+.btn-secondary {
+    background: #007bff; /* Azul para ações secundárias */
+}
+
+.btn-secondary:hover {
+    background: #0056b3;
+}
+
+.btn-success {
+    background: #27ae60;
+}
+
+.btn-success:hover {
+    background: #229954;
+}
+
+/* Totais */
+.totals-section {
+    background: #e6f7ff; /* Azul muito claro */
+    padding: 1.5rem;
+    border-radius: 10px;
+    margin-top: 2rem;
+    border: 1px solid #b3e0ff;
+}
+
+.totals-section h3 {
+    text-align: center;
+    color: #0056b3;
+    margin-bottom: 1.5rem;
+    font-size: 1.8em;
+}
+
+.totals-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    text-align: center;
+}
+
+.total-item {
+    background: #ffffff;
+    padding: 1.2rem;
+    border-radius: 8px;
+    border: 1px solid #e0e0e0;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.total-label {
+    font-weight: bold;
+    color: #2c3e50;
+    font-size: 1.1em;
+    margin-bottom: 5px;
+}
+
+.total-value {
+    font-size: 1.5em;
+    color: #d35400; /* Laranja para destaque */
+    font-weight: bold;
+}
+
+/* Tabela de Resultados */
+.results-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    margin-top: 2rem;
+}
+
+.results-table th,
+.results-table td {
+    padding: 15px;
+    text-align: center;
+    border-bottom: 1px solid #eee;
+}
+
+.results-table th {
+    background: #0056b3; /* Azul escuro */
+    color: white;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.results-table tr:nth-child(even) {
+    background: #f8f9fa;
+}
+
+.results-table tr:hover {
+    background: #e0f2f7; /* Azul muito claro ao passar o mouse */
+}
+
+/* Navegação */
+.navigation {
+    text-align: center;
+    margin: 2.5rem 0;
+    padding: 1rem;
+    background: #f0f0f0;
+    border-radius: 8px;
+    box-shadow: inset 0 1px 3px rgba(0,0,0,0.05);
+}
+
+.navigation a {
+    margin: 0 15px;
+    font-weight: bold;
+    color: #007bff;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.navigation a:hover {
+    color: #0056b3;
+}
+
+/* Mensagens de Alerta */
+.alert {
+    padding: 1.2rem;
+    margin: 1.5rem 0;
+    border-radius: 8px;
+    font-weight: bold;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.alert-success {
+    background: #d4edda;
+    border: 1px solid #c3e6cb;
+    color: #155724;
+}
+
+.alert-error {
+    background: #f8d7da;
+    border: 1px solid #f5c6cb;
+    color: #721c24;
+}
+
+/* Responsividade */
+@media (max-width: 992px) {
+    .container {
+        margin: 10px auto;
+        padding: 15px;
+    }
+    header h1 {
+        font-size: 2em;
+    }
+    .form-container {
+        padding: 1.5rem;
+    }
+    .jogadas-row {
+        grid-template-columns: repeat(auto-fit, minmax(60px, 1fr));
+        gap: 10px;
+    }
+    .totals-grid {
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    }
+    .results-table {
+        font-size: 11px;
+    }
+    .results-table th,
+    .results-table td {
+        padding: 10px;
+    }
+}
+
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 1.8em;
+    }
+    header p {
+        font-size: 1em;
+    }
+    .jogadas-row {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    .totals-grid {
+        grid-template-columns: 1fr;
+    }
+    .btn {
+        padding: 10px 20px;
+        font-size: 15px;
+    }
+    .navigation a {
+        margin: 0 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 10px;
+    }
+    header {
+        padding: 1rem;
+    }
+    header h1 {
+        font-size: 1.5em;
+    }
+    .form-container {
+        padding: 1rem;
+    }
+    .jogadas-row {
+        grid-template-columns: repeat(2, 1fr); /* 2 colunas em telas muito pequenas */
+    }
+    .results-table {
+        font-size: 10px;
+    }
+    .results-table th,
+    .results-table td {
+        padding: 8px;
+    }
+    .navigation a {
+        display: block;
+        margin: 5px 0;
+    }
+}
+
+
