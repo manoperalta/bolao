@@ -1,0 +1,7 @@
+payment/process_payment.php
+bolao_system.sql
+logs/*.log
+temp/
+.DS_Store   
+database
+includes/config.php
