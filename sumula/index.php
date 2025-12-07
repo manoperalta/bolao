@@ -210,10 +210,11 @@ input:focus, select:focus {
             </div>
         <?php endif; ?>
 
-        <div class="navigation">
-            <a href="resultados_user.php" class="btn btn-primary">Ver Resultados</a>
-             <a href="../dashboard.php" class="btn btn-primary">Dashboard</a>
-        </div>
+<div class="navigation" style="padding: 10px; display: flex; gap: 10px;">
+  <a href="resultados_user.php" class="gaming-btn gaming-btn-success">Ver Resultados</a>
+  <a href="../dashboard.php" class="gaming-btn gaming-btn-success">Dashboard</a>
+</div>
+
 
         <div class="form-container">
             <form method="POST" onsubmit="return confirmarEnvio()">
@@ -461,7 +462,7 @@ input:focus, select:focus {
                 </div>
 
                 <div class="form-group" style="text-align: center; margin-top: 2rem;">
-                    <button type="submit" class="btn btn-success">Salvar Jogo</button>
+                    <button type="submit" class="gaming-btn gaming-btn-success">Salvar Jogo</button>
                 </div>
             </form>
         </div>

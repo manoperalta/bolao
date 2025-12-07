@@ -43,7 +43,7 @@
 
                 <!-- Gaming Navigation -->
                 <div class="gaming-nav">
-                    <a href="sumula/index.php">
+                    <a href="select-game.php">
                         <i class="bi bi-plus-circle-fill me-2"></i>Novo Jogo
                     </a>
                     <a href="sumula/resultados_user.php">
@@ -63,9 +63,9 @@
                                 <h3 class="card-title" style="padding: 1rem;"><i class="bi bi-controller me-2"></i>Novo Jogo</h3>
                                 <p class="card-text" style="padding: 1rem;">Registre um novo jogo de bolão com todas as jogadas.</p>
                                 <?php if ($subscription_active): ?>
-                                    <a href="sumula/index.php" class="gaming-btn gaming-btn-success">Iniciar Jogo</a>
+                                    <a href="select-game.php" class="gaming-btn gaming-btn-success">Iniciar Jogo</a>
                                 <?php else: ?>
-                                    <a href="sumula/index.php" class="gaming-btn gaming-btn-success">Acesso Gratuito</a>
+                                    <a href="select-game.php" class="gaming-btn gaming-btn-success">Acesso Gratuito</a>
                                     
                                 <?php endif; ?>
                             </div>

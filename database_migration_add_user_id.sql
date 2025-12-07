@@ -1,4 +1,0 @@
-ALTER TABLE jogadores ADD COLUMN user_id INT AFTER nome;
-ALTER TABLE jogadores ADD CONSTRAINT fk_user_id FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE;
-
-

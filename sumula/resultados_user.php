@@ -194,11 +194,11 @@ try {
     </header>
 
     <div class="container mt-4">
-        <div class="navigation">
-            <a href="index.php" class="btn btn-primary">Novo Jogo</a>
-            <a href="../dashboard.php" class="btn btn-primary">Dashboard</a>
+        <div class="navigation" style="padding: 10px; display: flex; gap: 10px;">
+            <a href="index.php" class="gaming-btn gaming-btn-success">Novo Jogo</a>
+            <a href="../dashboard.php" class="gaming-btn gaming-btn-success">Dashboard</a>
             <?php if (isset($_GET['sessao_id'])): ?>
-                <a href="resultados_user.php" class="btn">Voltar às Sessões</a>
+                <a href="resultados_user.php" class="gaming-btn gaming-btn-success">Voltar</a>
             <?php endif; ?>
         </div>
 
@@ -238,7 +238,7 @@ try {
                                     <td><?php echo $sessao['ttt_acumulado'] ?: 0; ?></td>
                                     <td><?php echo number_format($sessao['media_geral'] ?: 0, 2); ?></td>
                                     <td>
-                                        <a href="?sessao_id=<?php echo $sessao['sessao_id']; ?>" class="btn">Ver Detalhes</a>
+                                        <a href="?sessao_id=<?php echo $sessao['sessao_id']; ?>" class="gaming-btn gaming-btn-success">Ver</a>
                                     </td>
                                 </tr>
                             <?php endforeach; ?>

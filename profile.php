@@ -164,10 +164,10 @@
     <div class="profile-container">
         <h2 style="text-align: center; margin-bottom: 30px;">Meu Perfil</h2>
         
-        <div class="navigation">
-            <a href="dashboard.php" class="btn btn-primary">Dashboard</a>
+        <div class="navigation" style="padding: 10px; display: flex; gap: 10px;">
+            <a href="dashboard.php" class="gaming-btn gaming-btn-success">Dashboard</a>
 
-            <a href="sumula/resultados.php" class="btn btn-primary">Resultados</a>
+            <a href="sumula/resultados.php" class="gaming-btn gaming-btn-success">Resultados</a>
         </div>
         
         <?php if ($error): ?>
@@ -225,9 +225,9 @@
                 <input type="password" id="confirm_password" name="confirm_password">
             </div>
             
-            <button type="submit" class="btn btn-success">Atualizar Perfil</button>
+            <button type="submit" class="gaming-btn gaming-btn-success">Atualizar Perfil</button>
         </form>
-        <a href="dashboard.php" class="btn btn-primary" style="margin-top: 20px; display: inline-block;">Voltar ao Dashboard</a>
+        <a href="dashboard.php" class="gaming-btn gaming-btn-success" style="margin-top: 20px; display: inline-block;">Voltar ao Dashboard</a>
     </div>
     <?php include 'template/footer.php'; ?>
     <script>
